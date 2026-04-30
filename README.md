@@ -88,7 +88,7 @@ Ecossistema de auto-conhecimento com **domínio próprio** e **2 modelos de rece
 ## 📩 Vamos conversar
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/gabrielschaussard)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gabriel_schaussard@hotmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:schaussard.dev@gmail.com)
 [![Arcanum Realm](https://img.shields.io/badge/Arcanum_Realm-1a1a2e?style=for-the-badge&logo=stardock&logoColor=gold)](https://arcanumrealm.com)
 
 **Aberto a vagas jr/pleno full-stack — remoto preferencial, aberto a presencial Curitiba.**
