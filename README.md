@@ -41,30 +41,6 @@ Em 2026 ser dev não é decorar sintaxe. É **identificar problema**, **decompor
 
 > ⚠️ **Sobre repos privados:** os projetos abaixo estão em **uso ativo de produção** (instituição empregadora ou produtos monetizados) — código fonte privado por motivos de NDA/IP. Demos linkadas para validação.
 
-### 🏢 [MetaControl](https://metacontrol.vercel.app) — Sistema interno B2B
-Sistema de gestão de metas financeiras em uso interno na **ILAPEO** (operação clínica de 2.000 atendimentos/mês).
-
-- Pipeline server-side de XLSX que processa **49.000+ linhas em ~12 segundos**
-- Dashboard com **5 KPIs** em tempo real, projeções, ranking e heatmap de dias úteis
-- Auth + Row Level Security + RBAC com 2 níveis via Supabase
-- Cache via `unstable_cache` com invalidação por tag após import
-
-**Stack:** `Next.js` · `React` · `TypeScript` · `Supabase` · `Tailwind` · `Recharts` · `xlsx`
-
----
-
-### 🏥 [Controle de Anestesistas](https://controle-anestesistas.vercel.app) — Sistema interno clínico
-Sistema de gestão da equipe de anestesistas das 2 clínicas da **ILAPEO**.
-
-- CRUD com upload + crop nativo de fotos
-- Sistema de agendamento com **5 filtros de status** + busca multi-campo
-- Wizards multi-step com Framer Motion em **4 etapas** (Perfil → Contato → Documentos → Revisão)
-- Workflow `keep-alive` em GitHub Actions (2x/semana) evita pausa do Supabase free-tier
-
-**Stack:** `Next.js 16` · `React 19` · `TypeScript` · `Supabase` · `Tailwind 4` · `shadcn/ui` · `Framer Motion`
-
----
-
 ### 🌌 [Arcanum Realm](https://arcanumrealm.com) — Ecossistema indie
 Ecossistema de auto-conhecimento com **domínio próprio** e **2 modelos de receita ativos**.
 
