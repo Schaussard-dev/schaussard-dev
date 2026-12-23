@@ -1,70 +1,32 @@
-# Olá, sou o Gabriel 👋
+# Oi, sou o Gabriel
 
-### Full-stack Developer · Next.js · Supabase · AI-native
+**Desenvolvedor full-stack júnior. Transformo planilha e rotina manual em sistema.**
 
-Vim do **administrativo/financeiro** (CST em Gestão Financeira) e construo sistemas que resolvem **problemas reais** — desde ferramentas internas em produção na instituição empregadora até produtos indie sob domínio próprio.
+Vim do administrativo e comecei a programar em Python, com automações que liam fichas de cadastro e geravam PDFs. Hoje crio sistemas internos, automações e produtos web com TypeScript, React, Node.js e PostgreSQL, com apoio de IA no dia a dia.
 
-Em 2026 ser dev não é decorar sintaxe. É **identificar problema**, **decompor solução** e **orquestrar IA** pra executar com qualidade. Faço isso todos os dias.
+## Projetos
 
----
+### [Arcanum Realm](https://www.arcanumrealm.com) (código privado, site no ar)
 
-## 🛠 Stack
+Plataforma própria que gera mapas astrais personalizados, com pagamento online e entrega em PDF. Já são mais de 100 vendas.
 
-**Frontend**
+- Pix e cartão pelo Mercado Pago, com proteção contra cobrança dupla
+- Textos gerados por IA, com validação da resposta e alternativa em caso de falha
+- Processamento em filas e testes automatizados
 
-![Next.js](https://img.shields.io/badge/Next.js-000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
+`Next.js` `React` `TypeScript` `Node.js` `PostgreSQL` `Supabase` `Inngest` `Vitest`
 
-**Backend**
+### [Kurio](https://github.com/Schaussard-dev/kurio-nft-marketplace) (código aberto)
 
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+Desafio técnico de front-end: marketplace com preço e estoque em tempo real, carrinho, pagamento e conta do usuário. O back-end é simulado.
 
-**Integrações & Deploy**
+- Testes de ponta a ponta para compra, pagamento recusado, queda de conexão e uso só pelo teclado
+- Nota 100 em acessibilidade no Lighthouse, nas duas páginas auditadas
 
-![Vercel](https://img.shields.io/badge/Vercel-000?style=for-the-badge&logo=vercel&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Mercado Pago](https://img.shields.io/badge/Mercado_Pago-00B1EA?style=for-the-badge&logo=mercadopago&logoColor=white)
+`React 19` `TypeScript` `TanStack Query` `Tailwind CSS` `Playwright` `Vitest`
 
-**Dados**
+## Contato
 
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+Aberto a vagas de desenvolvedor júnior: remoto, ou presencial/híbrido em Curitiba e região.
 
----
-
-## 🚀 Projetos em produção
-
-> ⚠️ **Sobre repos privados:** os projetos abaixo estão em **uso ativo de produção** (instituição empregadora ou produtos monetizados) — código fonte privado por motivos de NDA/IP. Demos linkadas para validação.
-
-### 🌌 [Arcanum Realm](https://arcanumrealm.com) — Ecossistema indie
-Ecossistema de auto-conhecimento com **domínio próprio** e **2 modelos de receita ativos**.
-
-- **Mapa Astral** (one-time R$ 67): fluxo `form → Mercado Pago → PDF de 15+ páginas → WhatsApp em 24h`
-- **Frequencies** (assinatura R$ 9,90–29,90/mês): SaaS com 3 tiers, audio streaming, gamificação (streaks, achievements), feature gating
-
-**Stack:** `Next.js` · `React` · `TypeScript` · `Supabase` · `Tailwind` · `Mercado Pago` · `WhatsApp Business API`
-
----
-
-## 🎓 Sobre
-
-- 🎓 **CST em Gestão Financeira** — UNIFACEAR (concluído Dez 2024)
-- 📜 **Certificações:** Power BI (Conquer) · Python Impressionador (Hashtag Treinamentos)
-- 🌎 Araucária, PR · Brasil
-- 🇧🇷 Português nativo · 🇬🇧 Inglês avançado (leitura, compreensão e escrita)
-- 🤖 **AI-native:** oriento ferramentas de IA como force multiplier de execução
-
----
-
-## 📩 Vamos conversar
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/gabrielschaussard)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:schaussard.dev@gmail.com)
-[![Arcanum Realm](https://img.shields.io/badge/Arcanum_Realm-1a1a2e?style=for-the-badge&logo=stardock&logoColor=gold)](https://arcanumrealm.com)
-
-**Aberto a vagas jr/pleno full-stack — remoto preferencial, aberto a presencial Curitiba.**
+[LinkedIn](https://www.linkedin.com/in/gabrielschaussard/)
