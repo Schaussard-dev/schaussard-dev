@@ -29,4 +29,4 @@ Desafio técnico de front-end: marketplace com preço e estoque em tempo real, c
 
 Aberto a vagas de desenvolvedor júnior: remoto, ou presencial/híbrido em Curitiba e região.
 
-[LinkedIn](https://www.linkedin.com/in/gabrielschaussard/)
+[LinkedIn](https://www.linkedin.com/in/gabrielschaussard/) | [schaussard.dev@gmail.com](mailto:schaussard.dev@gmail.com)
