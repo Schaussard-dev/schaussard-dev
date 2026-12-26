@@ -16,7 +16,7 @@ Plataforma própria que gera mapas astrais personalizados, com pagamento online 
 
 `Next.js` `React` `TypeScript` `Node.js` `PostgreSQL` `Supabase` `Inngest` `Vitest`
 
-### [Kurio](https://github.com/Schaussard-dev/kurio-nft-marketplace) (código aberto)
+### [Kurio](https://github.com/Schaussard-dev/kurio-nft-marketplace) (código aberto, [demonstração no ar](https://kurio-schaussard.vercel.app))
 
 Desafio técnico de front-end: marketplace com preço e estoque em tempo real, carrinho, pagamento e conta do usuário. O back-end é simulado.
 
